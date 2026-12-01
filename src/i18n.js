@@ -58,17 +58,15 @@ const englishText = new Map([
 
   [`Fotografické služby:`, `Photography services:`],
   [`Emoce ve světle a stínu`, `Emotion in light and shadow`],
-  [`Zachycuji okamžiky, osobnosti a příběhy pro jednotlivce, umělce i firmy. Každý snímek má svůj vlastní tep.`, `I capture moments, personalities and stories for individuals, artists and businesses. Every image has a pulse of its own.`],
+  [`Zachycuji okamžiky, osobnosti a momenty pro jednotlivce, umělce, rodiny i firmy. Každý snímek má svůj vlastní příběh.`, `I capture moments and personalities for individuals, artists, families and businesses. Every photograph tells its own story.`],
   [`Reportážní a eventová fotografie`, `Documentary and event photography`],
-  [`Festivaly, koncerty, kulturní akce a firemní setkání. Autentická atmosféra tak, jak se odehrává.`, `Festivals, concerts, cultural events and company gatherings. Their authentic atmosphere, just as it unfolds.`],
+  [`Festivaly, koncerty, kulturní akce, oslavy i setkání. Zachycení atmosféry, energie, lidí, umělců a autentických momentů tak, jak se právě odehrávají.`, `Festivals, concerts, cultural events, celebrations and gatherings. Capturing the atmosphere, energy, people, artists and authentic moments as they unfold.`],
   [`Portrétní a rodinná fotografie`, `Portrait and family photography`],
   [`Individuální, párové i rodinné portréty s přirozeným charakterem a opravdovým výrazem.`, `Individual, couple and family portraits that reveal natural character and genuine expression.`],
   [`Umělecké a kreativní portréty`, `Fine art and creative portraits`],
   [`Světlo, stíny a vizuální vyprávění proměňují portrét v osobní umělecké dílo.`, `Light, shadow and visual storytelling turn a portrait into a personal work of art.`],
   [`Svatební fotografie`, `Wedding photography`],
   [`Váš den od intimních detailů po spontánní oslavy, citlivě a bez zbytečného aranžování.`, `Your day, from intimate details to spontaneous celebrations, photographed with care and without unnecessary staging.`],
-  [`Hudební fotografie a zákulisí`, `Music photography and backstage`],
-  [`Živá hudba, DJové, performeři a energie mezi umělcem a publikem.`, `Live music, DJs, performers and the energy between artist and audience.`],
   [`Lifestylová a osobní brandingová fotografie`, `Lifestyle and personal branding photography`],
   [`Vizuální příběhy pro kreativce, umělce a značky s autentickou identitou.`, `Visual stories for creatives, artists and brands building an authentic identity.`],
   [`Produktová a komerční fotografie`, `Product and commercial photography`],
@@ -81,8 +79,6 @@ const englishText = new Map([
   [`Ručně psaná slova, jména a fráze proměněné v originální kompozice.`, `Handwritten words, names and phrases transformed into original compositions.`],
   [`Kaligrafie pro svatby a události`, `Calligraphy for weddings and events`],
   [`Svatební kaligrafie pro oznámení, jmenovky, menu, obálky i zasedací pořádky.`, `Wedding calligraphy for invitations, place cards, menus, envelopes and seating plans.`],
-  [`Personalizované dárky na míru`, `Personalized gifts`],
-  [`Jména, data a osobní vzkazy jako smysluplný a trvalý dar.`, `Names, dates and personal messages made into meaningful, lasting gifts.`],
   [`Ručně psané citáty a poezie`, `Handwritten quotes and poetry`],
   [`Texty písní, básně a myšlenky navržené jako obrazy pro domovy i kreativní prostory.`, `Lyrics, poems and thoughts composed as artwork for homes and creative spaces.`],
 
@@ -103,7 +99,7 @@ const englishText = new Map([
   [`Vyberte službu`, `Choose a service`], [`Jiné`, `Other`], [`Váš nápad`, `Your idea`],
   [`Webová stránka`, `Website`], [`Odeslat poptávku`, `Send inquiry`],
   [`Údaje použiji pouze k odpovědi na vaši zprávu. Formulář vyžaduje nastavené doručování e-mailů.`, `I will use your details only to reply to your message. Email delivery must be configured for this form.`],
-  [`Nápad.`, `An idea.`], [`Světlo a stín. Tvůj příběh.`, `Light and shadow. Your story.`], [`Selecta Art. Všechna práva vyhrazena.`, `Selecta Art. All rights reserved.`]
+  [`Nápad. Světlo a stín. Tvůj příběh.`, `An idea. Light and shadow. Your story.`], [`Selecta Art. Všechna práva vyhrazena.`, `Selecta Art. All rights reserved.`]
 ]);
 
 const englishAttributes = new Map([
