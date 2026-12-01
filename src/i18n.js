@@ -5,11 +5,9 @@ const englishText = new Map([
   [`Celá galerie`, `View all`], [`Celý výběr`, `View all`], [`O mně`, `About me`],
   [`Příběh`, `Story`], [`Fotografie`, `Photography`], [`Kaligrafie`, `Calligraphy`], [`Galerie`, `Gallery`], [`Kontakt`, `Contact`],
   [`FOTOGRAFIE & KALIGRAFIE`, `PHOTOGRAPHY & CALLIGRAPHY`],
-  [`Umělecká fotografie`, `Fine art photography`],
-  [`a zakázková kaligrafie`, `and bespoke calligraphy`],
-  [`Prostor, kde se světlo a stín potkávají s tahem pera. Zachycuji prchavé emoce, autentické příběhy a tvořím umění s duší.`, `A space where light and shadow meet the stroke of a pen. I capture fleeting emotions and authentic stories, and create art with soul.`],
+  [`Selecta Art – je kreativní stránkou mého nitra – je to prostor, kde se setkávají fotografie, kaligrafie, hudba a příroda.`, `Selecta Art is the creative side of my inner world – a space where photography, calligraphy, music and nature meet.`],
   [`Prohlédnout tvorbu`, `Explore the work`], [`Nezávazná poptávka`, `Get in touch`],
-  [`Vidět. Cítit. Uchovat.`, `See. Feel. Preserve.`],
+  [`Porozumět, objevovat, tvořit`, `Understand, explore, create`],
   [`ILUSTRAČNÍ VIZUÁL · NAHRAĎTE PORTRÉTEM AUTORA`, `ILLUSTRATIVE IMAGE · REPLACE WITH THE ARTIST'S PORTRAIT`],
   [`Přečíst celý příběh`, `Read the full story`],
   [`VÝBĚR TVORBY`, `SELECTED WORK`], [`Tři pohledy na`, `Three views of`],
@@ -47,7 +45,7 @@ const englishText = new Map([
   [`Příběh Selecta Art:`, `The Selecta Art story:`],
   [`Kde se vnitřní svět`, `Where the inner world`],
   [`potkává s vnějším`, `meets the outer one`],
-  [`…S focením jsem začal v roce 2011, kdy jsem hledal způsob, jak dát podobu emocím a pocitům ukrytým hluboko v sobě. Jako introvert a umělecky založený pozorovatel jsem se na svět vždy díval trochu jiným pohledem – všímal jsem si detailů, nálad, gest a okamžiků, které by jinak mohly zůstat přehlíženy. Fotografie pro mě nikdy nebyla jen o samotném pořízení snímku... Je o emocích, okamžicích, radosti i smutku. Jde o zachycení pocitu dříve, než navždy zmizí.`, `…I began taking photographs in 2011, looking for a way to give shape to emotions and feelings hidden deep within me. As an introvert and an artistically minded observer, I have always seen the world a little differently – noticing details, moods, gestures and moments that might otherwise go unseen. Photography has never been just about taking a picture for me... It is about emotion, moments, joy and sorrow. It is about capturing a feeling before it disappears forever.`],
+  [`…S fotografií jsem začal v roce 2011, kdy jsem hledal způsob, jak dát podobu emocím a pocitům ukrytým hluboko v sobě. Jako introvert a umělecky založený pozorovatel jsem se na svět vždy díval trochu jiným pohledem – všímal jsem si detailů, nálad, gest a okamžiků, které by jinak mohly zůstat přehlíženy. Fotografie pro mě nikdy nebyla jen o samotném pořízení snímku... Je o emocích, okamžicích, radosti i smutku. Jde o zachycení pocitu dříve, než navždy zmizí.`, `…I began with photography in 2011, looking for a way to give shape to emotions and feelings hidden deep within me. As an introvert and an artistically minded observer, I have always seen the world a little differently – noticing details, moods, gestures and moments that might otherwise go unseen. Photography has never been just about taking a picture for me... It is about emotion, moments, joy and sorrow. It is about capturing a feeling before it disappears forever.`],
   [`...představuje kreativní stránku mého nitra. Prostor, kde se potkává fotografie, kaligrafie, hudba, příroda a vše, co propojuje můj vnitřní svět s tím vnějším. Někdy introvert, jindy extrovert.`, `...represents the creative side of my inner world. A space where photography, calligraphy, music, nature and everything that connects my inner world with the outer one come together. Sometimes an introvert, sometimes an extrovert.`],
   [`… myšlenka vznikla ve chladný podzimní večer roku 2011 kdy jsem hledal způsob, jak dát podobu emocím a pocitům, které se ve mně skrývaly. Jako introvert a umělecky založený pozorovatel jsem se na svět vždy díval trochu jiným pohledem – všímal jsem si detailů, nálad, gest i okamžiků, které by jinak mohly zůstat bez povšimnutí.`, `… the idea was born on a cold autumn evening in 2011, when I was searching for a way to give shape to the emotions and feelings hidden inside me. As an introvert and an artistically minded observer, I have always looked at the world a little differently – noticing details, moods, gestures and moments that might otherwise have gone unnoticed.`],
   [`Vzhledem k tomu, že jsem dvakrát moc peněz neměl, to byl docela švihlý nápad, ale hned druhý den jsem si koupil svůj první fotoaparát... a narodil projekt Selecta Art.`, `I did not have much money, so it was a rather wild idea. But the very next day I bought my first camera... and Selecta Art was born.`],
@@ -98,14 +96,14 @@ const englishText = new Map([
   [`Vizuály v této ukázce byly vytvořeny pro návrh webu a nepředstavují skutečné portfolio Selecta Art.`, `The images in this preview were created for the website design and do not represent Selecta Art's actual portfolio.`],
 
   [`Pojďme společně`, `Let's create`], [`vytvořit něco`, `something`], [`smysluplného.`, `meaningful together.`],
-  [`Každý projekt začíná nápadem a každý příběh si zaslouží individuální přístup. Hledáte fotografa, umělecký portrét nebo kaligrafický originál? Napište mi.`, `Every project begins with an idea, and every story deserves a personal approach. Looking for a photographer, an artistic portrait or an original calligraphy piece? Write to me.`],
+  [`Každý projekt začíná nápadem a každý příběh si zaslouží individuální přístup. Ať už hledáte profesionální fotografii, osobní umělecký portrét, vizuální vyprávění příběhu pro událost nebo jedinečný kaligrafický výtvor, rád prozkoumám vaše nápady a přivedu je k životu.`, `Every project begins with an idea, and every story deserves a personal approach. Whether you are looking for professional photography, a personal artistic portrait, visual storytelling for an event or a unique calligraphy piece, I would be glad to explore your ideas and bring them to life.`],
   [`TELEFON`, `PHONE`], [`Zobrazit e-mail`, `Show email`], [`Zobrazit telefon`, `Show phone number`],
   [`Řekněte mi o svém nápadu`, `Tell me about your idea`], [`Ozvu se vám osobně, jakmile to bude možné.`, `I'll get back to you personally as soon as I can.`],
   [`Vaše jméno`, `Your name`], [`E-mail`, `Email`], [`Co vás zajímá?`, `What are you interested in?`],
   [`Vyberte službu`, `Choose a service`], [`Jiné`, `Other`], [`Váš nápad`, `Your idea`],
   [`Webová stránka`, `Website`], [`Odeslat poptávku`, `Send inquiry`],
   [`Údaje použiji pouze k odpovědi na vaši zprávu. Formulář vyžaduje nastavené doručování e-mailů.`, `I will use your details only to reply to your message. Email delivery must be configured for this form.`],
-  [`Světlo. Stín. Příběh.`, `Light. Shadow. Story.`], [`Selecta Art. Všechna práva vyhrazena.`, `Selecta Art. All rights reserved.`]
+  [`Nápad. Světlo a stín. Tvůj příběh.`, `An idea. Light and shadow. Your story.`], [`Selecta Art. Všechna práva vyhrazena.`, `Selecta Art. All rights reserved.`]
 ]);
 
 const englishAttributes = new Map([
