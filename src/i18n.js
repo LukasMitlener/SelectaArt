@@ -103,7 +103,7 @@ const englishText = new Map([
   [`Vyberte službu`, `Choose a service`], [`Jiné`, `Other`], [`Váš nápad`, `Your idea`],
   [`Webová stránka`, `Website`], [`Odeslat poptávku`, `Send inquiry`],
   [`Údaje použiji pouze k odpovědi na vaši zprávu. Formulář vyžaduje nastavené doručování e-mailů.`, `I will use your details only to reply to your message. Email delivery must be configured for this form.`],
-  [`Nápad. Světlo a stín. Tvůj příběh.`, `An idea. Light and shadow. Your story.`], [`Selecta Art. Všechna práva vyhrazena.`, `Selecta Art. All rights reserved.`]
+  [`Nápad.`, `An idea.`], [`Světlo a stín. Tvůj příběh.`, `Light and shadow. Your story.`], [`Selecta Art. Všechna práva vyhrazena.`, `Selecta Art. All rights reserved.`]
 ]);
 
 const englishAttributes = new Map([
