@@ -12,6 +12,13 @@ npm test
 Vercel používá `vercel.json` (`outputDirectory: public`). Při sestavení nahradí SEO adresy doménou z `VERCEL_PROJECT_PRODUCTION_URL` a vloží CSP pro lokální skripty a JSON-LD.
 Dočasný náhled na Vercelu se sestavuje s `noindex`; zdrojový HTML zůstává připravený pro finální doménu.
 
+## Základní zabezpečení
+
+- Vercel pro `*.vercel.app` zajišťuje HTTPS, přesměrování z HTTP a HSTS. Při přesunu na vlastní hosting znovu ověřte TLS certifikát, přesměrování a HSTS.
+- `vercel.json` nastavuje ochranu proti vložení do cizí stránky, MIME sniffingu, nechtěnému sdílení zdrojů a přístupu ke kameře, mikrofonu a poloze. Sestavení přidává CSP, která povoluje jen vlastní skripty, styly, obrázky, písma a spojení.
+- Kontaktní endpoint přijímá pouze JSON ze stejného původu, čte nejvýše 8 KiB dat, kontroluje pole a používá honeypot. Odpovědi se neukládají do cache a odeslání na Resend má osmivteřinový limit.
+- Počítadlo pokusů v paměti funkce je jen doplňková ochrana: různé instance Vercelu ho nesdílejí. Pokud se formulář aktivuje, nastavte pro `/api/contact` také limit požadavků ve Vercel Firewallu a sledujte doručování a provoz.
+
 ## Před ostrým spuštěním
 
 - `artist-portrait.jpg` je skutečný portrét dodaný autorem. Tři ukázky na úvodu a obsah galerie zatím zůstávají **ilustrační**; nahraďte je vlastní tvorbou a aktualizujte popisky. Stránka Selecta's Choice neuvádí žádné konkrétní dílo jako dostupné k prodeji.
